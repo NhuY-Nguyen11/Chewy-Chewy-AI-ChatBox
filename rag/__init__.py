@@ -1,3 +1,3 @@
-from .core_test import RAG
+from .core import RAG
 
 # from rag.mongo_client import MongoClient
